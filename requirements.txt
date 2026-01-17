@@ -1,0 +1,13 @@
+# Typing Trainer - Luyện Gõ 10 Ngón với Camera
+# Cài đặt các package cần thiết:
+
+opencv-python>=4.5.0
+Pillow>=8.0.0
+
+# Built-in libraries (không cần cài):
+# tkinter (có sẵn trong Python)
+# time (built-in)
+# random (built-in)
+# json (built-in)
+# datetime (built-in)
+# threading (built-in)
